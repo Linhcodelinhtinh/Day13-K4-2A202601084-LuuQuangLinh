@@ -4,13 +4,17 @@ slis:
   latency_p95_ms:
     objective: 3000
     target: 99.5
-    note: Replace with your group's target
+    note: Group target P95 latency below 3000ms for 99.5% of requests
   error_rate_pct:
     objective: 2
     target: 99.0
+    note: Group target error rate below 2% for 99.0% of time
   daily_cost_usd:
     objective: 2.5
     target: 100.0
+    note: Daily total cost below $2.50 USD
   quality_score_avg:
     objective: 0.75
     target: 95.0
+    note: Average response quality score at least 0.75
+

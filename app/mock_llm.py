@@ -5,6 +5,7 @@ import time
 from dataclasses import dataclass
 
 from .incidents import STATE
+from .tracing import observe
 
 
 @dataclass
@@ -24,6 +25,7 @@ class FakeLLM:
     def __init__(self, model: str = "claude-sonnet-4-5") -> None:
         self.model = model
 
+    @observe(as_type="span")
     def generate(self, prompt: str) -> FakeResponse:
         time.sleep(0.15)
         input_tokens = max(20, len(prompt) // 4)
@@ -35,3 +37,4 @@ class FakeLLM:
             "Use retrieved context and keep responses concise."
         )
         return FakeResponse(text=answer, usage=FakeUsage(input_tokens, output_tokens), model=self.model)
+
