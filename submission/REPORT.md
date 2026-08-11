@@ -9,15 +9,15 @@
 
 ## 2. Kết quả kỹ thuật
 
-- Điểm `validate_logs.py`:
+- Điểm `validate_logs.py`: 100/100 (Baseline: 30/100 -> Sau Checkpoint 1: 100/100)
 - Tổng số traces:
-- Số PII leak còn lại:
+- Số PII leak còn lại: 0
 - Link/đường dẫn dashboard:
 
 ## 3. Logging và tracing
 
-- Evidence correlation ID:
-- Evidence PII redaction:
+- Evidence correlation ID: `req-eeae4ed6` (Format `req-<8-char-hex>`, trích xuất từ header hoặc tự sinh và truyền qua response header `x-request-id`)
+- Evidence PII redaction: `"What is your refund policy? My email is [REDACTED_EMAIL]"`
 - Evidence trace waterfall:
 - Giải thích một span đáng chú ý:
 
