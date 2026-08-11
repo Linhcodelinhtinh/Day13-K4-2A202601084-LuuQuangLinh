@@ -5,7 +5,7 @@
 - **Tên nhóm:** 5-=1AngryMen
 - **Nhóm trưởng:** Lưu Quang Linh — 2A202601084
 - **Repository URL:** https://github.com/Linhcodelinhtinh/Day13-K4-2A202601084-LuuQuangLinh
-- **Commit SHA bản nộp:** commit chứa báo cáo hoàn chỉnh được ghi tại mục đóng góp và SHA `HEAD` được nộp trên Codelabs.
+- **Commit SHA báo cáo hoàn chỉnh:** `81b543cef7a5fcd33cf28a28c31a4bf32305d866`; SHA chốt sau kiểm tra cuối được nộp trên Codelabs.
 - **Thành viên và vai trò:**
   - Lưu Quang Linh — Logging & Middleware.
   - Nguyễn Khánh Toàn — Security & Compliance.
@@ -60,7 +60,7 @@
 | Lưu Quang Linh | CP1: Middleware, Correlation ID và log metadata | [`6dec5f8`](https://github.com/Linhcodelinhtinh/Day13-K4-2A202601084-LuuQuangLinh/commit/6dec5f87aff95f7881e3fe2f68b1a36851564be8) | Duy trì context xuyên suốt request và làm log có thể truy vết. |
 | Nguyễn Khánh Toàn | CP1: processor, regex redaction và che PII toàn cục | [`2815ef6`](https://github.com/Linhcodelinhtinh/Day13-K4-2A202601084-LuuQuangLinh/commit/2815ef6856a562d8ef5b4419540eaa043fa67e94) | Thiết kế redaction trước khi dữ liệu nhạy cảm đi vào log/trace. |
 | Võ Duy Quang | CP2: Langfuse, metrics, SLO, alert rules và runbook | [`eba2aa8`](https://github.com/Linhcodelinhtinh/Day13-K4-2A202601084-LuuQuangLinh/commit/eba2aa8) | Kết hợp metrics, sub-span tracing và alert dựa trên triệu chứng. |
-| Nguyễn Văn Huy Hoàng | Load test, dashboard spec, điều tra CP3 và hoàn thiện REPORT | Commit báo cáo hoàn chỉnh (cập nhật sau bước commit) | Điều tra theo chuỗi Metrics → Traces → Logs và trình bày kết luận bằng evidence. |
+| Nguyễn Văn Huy Hoàng | Load test, dashboard spec, điều tra CP3 và hoàn thiện REPORT | [`81b543c`](https://github.com/Linhcodelinhtinh/Day13-K4-2A202601084-LuuQuangLinh/commit/81b543cef7a5fcd33cf28a28c31a4bf32305d866) | Điều tra theo chuỗi Metrics → Traces → Logs và trình bày kết luận bằng evidence. |
 
 ## 8. Kịch bản demo nhanh
 
