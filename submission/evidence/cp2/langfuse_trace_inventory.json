@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-08-11T17:33:00+07:00",
+  "source": "Langfuse Public API",
+  "total_traces": 106,
+  "managed_prompt_traces": 60,
+  "minimum_required": 10,
+  "sample_trace_ids": [
+    "6f82123826737fef431629d84035eb73",
+    "b088267b7c792d9eea4043e4227ef071",
+    "64c422ff773e9f25b8f8acdef37c8240",
+    "0749b4989f2be738859b2e7702eead5a",
+    "abe67556d6e5df3b16babd97de0c590b"
+  ],
+  "prompt_trace_ids": {
+    "baseline_v1": "898081e9453e79d3d696a0e05b028b41",
+    "candidate_v2": "33e5a2cf16329bebf0447cd0e6fe694d",
+    "production_v2": "1991bad86d90cbde23a4314487907316"
+  },
+  "contains_credentials": false
+}
